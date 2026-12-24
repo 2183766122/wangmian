@@ -6,32 +6,32 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.231.132
+  server: 104.18.94.107
   port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 162.159.249.219
+  server: 188.114.96.3
   port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: shazam.wbciran.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /trn7TJz
+    path: /tyxyws
     headers:
-      Host: shazam.wbciran.com
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
